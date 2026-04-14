@@ -89,5 +89,8 @@ public class User {
         shoppingCart.clear();
         System.out.println("Checkout complete!\n");
     }
+    public String toString() {
+        return "Username: " + username + ", Email: " + email;
+    }
 
 }
