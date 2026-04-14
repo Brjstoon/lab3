@@ -33,7 +33,7 @@ public class Music extends Media{
     public List<Music> generatePlaylist(List<Music> musicCatalog) {
         List<Music> playlist = new ArrayList<>();
         for (Music m : musicCatalog) {
-            if (m != this && m.getAuteur().equalsIgnoreCase(this.getAuteur())) {
+            if (m != this && m.getArtist().equalsIgnoreCase(this.getArtist())) {
                 playlist.add(m);
             }
         }
@@ -42,6 +42,7 @@ public class Music extends Media{
 
     @Override
     public String toString() {
-        return "Music{" + "artist='" + artist + '\'' + '}';
+        return super.toString() + ", Artist: " + artist;
     }
+
 }
